@@ -1,6 +1,6 @@
 # MVP List
 
-BigTimeSound is a Spotify clone, which is a popular music streaming service. The app has paved the way for the streaming and music industry. It maintains its many users due to its up-to-date UI and interactive features.
+BigTimeSound is a Spotify clone, a popular music streaming service. The app has paved the way for the streaming and music industry. It maintains its many users due to its up-to-date UI and interactive features.
 
 ## 1. Hosting on Heroku
 ## 2. New account creation, login, and guest/demo log in
