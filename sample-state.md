@@ -4,17 +4,17 @@
     songQueue: {
       1: {
         id: 1,
-        url: ""https://api.spotify.com/song1...",
+        url: "https://api.spotify.com/song1...",
         albumId: 11,
       },
       2: {
         id: 1,
-        url: ""https://api.spotify.com/song3...",
+        url: "https://api.spotify.com/song3...",
         albumId: 11,
       },
       3: {
         id: 1,
-        url: ""https://api.spotify.com/song7...",
+        url: "https://api.spotify.com/song7...",
         albumId: 11,
       }
     },
