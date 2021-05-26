@@ -1,6 +1,5 @@
- 
  {
-  ((*entities*)): {
+  entities: {
     songQueue: {
       1: {
         id: 1,
@@ -28,7 +27,7 @@
       11: {
         song_id: 11,
       }
-    }
+    },
     playlists: {
       11: {
         playlist_id: 11,
@@ -44,4 +43,3 @@
   },
   session: { currentUserId: 11 }
  }
- 
