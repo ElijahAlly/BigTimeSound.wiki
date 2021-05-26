@@ -1,3 +1,4 @@
+
 {
   entities: {
     songQueue: {
@@ -20,7 +21,17 @@
     user: {
       11: {
         id: 11,
-        username: "blue_macaw",       
+        username: "blue_macaw",
+      }
+    },
+    likedSongs: {
+      11: {
+        song_id: 11,
+      }
+    }
+    playlists: {
+      11: {
+        playlist_id: 11,
       }
     }
   },
