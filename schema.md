@@ -72,3 +72,18 @@
 - `song_id` refrences `songs`
 - index on `[:song_id, :artist_id], unique: true`
 ---
+
+## `playlists`
+
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `song_id`         | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+- `user_id` refrences `artists`
+- `song_id` refrences `songs`
+- index on `[:song_id, :user_id], unique: true`
+---
