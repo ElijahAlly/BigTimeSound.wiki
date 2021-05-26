@@ -57,6 +57,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 - `album_id` refrences `albums`
+- index on `:album_id, unique: true`
 ---
 
 ## `albums`
