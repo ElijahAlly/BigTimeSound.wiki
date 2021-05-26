@@ -1,5 +1,5 @@
 # Postgres Database Schema
-
+---
 ## `users`
 
 | column name       | data type | details                   |
@@ -71,3 +71,4 @@
 - `artist_id` refrences `artists`
 - `song_id` refrences `songs`
 - index on `[:song_id, :artist_id], unique: true`
+---
