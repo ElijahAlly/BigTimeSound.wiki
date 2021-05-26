@@ -1,6 +1,6 @@
  
  {
-  entities: {
+  ((*entities*)): {
     songQueue: {
       1: {
         id: 1,
