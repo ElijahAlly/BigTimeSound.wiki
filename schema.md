@@ -53,3 +53,17 @@
 | `updated_at`      | datetime  | not null                       |
 
 - `album_id` refrences `albums`
+
+## `albums`
+
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `artist_id`       | integer   | not null, indexed, foreign key |
+| `song_id`         | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+- `artist_id` refrences `artists`
+- `song_id` refrences `songs`
+- index on `[:song_id, :artist_id], unique: true`
