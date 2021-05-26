@@ -44,6 +44,7 @@
 | `updated_at`      | datetime  | not null                      |
 
 - `artist_id` refrences `artists`
+- index on `:artist_id, unique: true`
 ---
 
 ## `artists`
