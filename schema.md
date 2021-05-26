@@ -15,7 +15,7 @@
 - index on `username, unique: true`
 - index on `email, unique: true`
 - index on `session_token, unique: true`
-##
+---
 
 ## `likes`
 
@@ -30,7 +30,7 @@
 - `user_id` refrences `users`
 - `song_id` refrences `songs`
 - index on `[:song_id, :user_id], unique: true`
-##
+---
 
 ## `songs`
 
@@ -44,7 +44,7 @@
 | `updated_at`      | datetime  | not null                      |
 
 - `artist_id` refrences `artists`
-##
+---
 
 ## `artists`
 
@@ -56,7 +56,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 - `album_id` refrences `albums`
-##
+---
 
 ## `albums`
 
