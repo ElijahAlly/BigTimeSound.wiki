@@ -1,4 +1,5 @@
- ```{
+ ```JS
+{
   entities: {
     songQueue: {
       1: {
