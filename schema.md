@@ -80,7 +80,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-- `user_id` refrences `artists`
+- `user_id` refrences `users`
 - index on `:user_id, unique: true`
 ---
 
