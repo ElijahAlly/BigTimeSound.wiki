@@ -36,6 +36,6 @@ After logging in, a user can:
 
 ### 8. Production README (0.5 days)
 
-#### Bonus: Continuous playing
+#### **Bonus: Continuous playing
 - Allows for another selected/random song to be played after one finishes
 
