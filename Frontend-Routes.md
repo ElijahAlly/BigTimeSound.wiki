@@ -1,4 +1,4 @@
-The following routes will render components below the `home` page `nav-bar`
+The following routes will render components below the `nav-bar` on the `home` page 
 - `/`
    - `Splash`
 - `/login`
