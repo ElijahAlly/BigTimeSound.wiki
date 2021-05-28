@@ -1,3 +1,5 @@
+Welcome to BigTimeSound wiki!
+
 ## BigTimeSound Design Documents
 - [MVP List](https://github.com/ElijahAlly/BigTimeSound/wiki/mvp-list)
 - [Schema](https://github.com/ElijahAlly/BigTimeSound/wiki/schema)
