@@ -1,22 +1,17 @@
  ```JS
 {
   entities: {
-    songQueue: {
+    albums: {
       1: {
         id: 1,
-        url: "https://api.spotify.com/song1...",
-        albumId: 11,
+        name: 'album name here',
+        artist_id: 2
       },
       2: {
-        id: 1,
-        url: "https://api.spotify.com/song3...",
-        albumId: 11,
+        id: 2,
+        name: '2nd album name here',
+        artist_id: 2
       },
-      3: {
-        id: 1,
-        url: "https://api.spotify.com/song7...",
-        albumId: 11,
-      }
     },
     user: {
       11: {
