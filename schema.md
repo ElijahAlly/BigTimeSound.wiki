@@ -63,6 +63,7 @@
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
 | `artist_id`       | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -76,6 +77,7 @@
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
