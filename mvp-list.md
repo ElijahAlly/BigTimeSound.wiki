@@ -39,3 +39,5 @@ After logging in, a user can:
 #### **Bonus: Continuous playing
 - Allows for another selected/random song to be played after one finishes
 
+#### **Bonus: Most Played Songs
+- Creates and updates a playlist that ranks the most played songs in the BigTimeSound database
