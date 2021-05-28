@@ -30,7 +30,7 @@ After logging in, a user can:
 - Every album has a page that displays its songs and song length
 - Appears the same for each user who visits
 
-### 7. A progress bar (2 day)
+### 7. A progress bar (2 days)
 - Has a playback bar to view the time remaining, skip forward/back, pause/resume, and album cover
 - User can navigate to any tab without pausing music
 
