@@ -34,7 +34,8 @@ After logging in, a user can:
 - Has a playback bar to view the time remaining, skip forward/back, pause/resume, and album cover
 - User can navigate to any tab without pausing music
 
-### Bonus: Continuous playing
+### 8. Production README (0.5 days)
+
+## Bonus: Continuous playing
 - Allows for another selected/random song to be played after one finishes
 
-### 8. Production README (0.5 days)
