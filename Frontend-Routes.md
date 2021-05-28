@@ -6,7 +6,7 @@ The following routes will render components below the `nav-bar` on the `home` pa
 - `/signup`
    - `SessionForm`
 
-The following routes will render components to the right of the `sidebar` and above the `playback-bar`
+The following routes will render components to the right of the `sidebar` and above the `playback-bar` once logged in
 - `/search`
    - `SearchBar`
       - `SearchForm`
