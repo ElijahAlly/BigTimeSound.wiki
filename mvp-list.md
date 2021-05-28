@@ -36,8 +36,8 @@ After logging in, a user can:
 
 ### 8. Production README (0.5 days)
 
-#### **Bonus: Continuous playing
+#### **Bonus I: Continuous playing
 - Allows for another selected/random song to be played after one finishes
 
-#### **Bonus: Most Played Songs
+#### **Bonus II: Most Played Songs
 - Creates and updates a playlist that ranks the most played songs in the BigTimeSound database
