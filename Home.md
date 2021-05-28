@@ -5,3 +5,4 @@ Welcome to the BigTimeSound wiki!
 - [Schema](https://github.com/ElijahAlly/BigTimeSound/wiki/schema)
 - [Sample State](https://github.com/ElijahAlly/BigTimeSound/wiki/sample-state)
 - [Backend Routes](https://github.com/ElijahAlly/BigTimeSound/wiki/backend-routes)
+- [Frontend Routes](https://github.com/ElijahAlly/BigTimeSound/wiki/frontend-routes)
