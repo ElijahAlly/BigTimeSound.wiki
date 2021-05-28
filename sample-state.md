@@ -21,12 +21,21 @@
     },
     likedSongs: {
       11: {
-        song_id: 11,
+        id: 11,
+        artist_id: 4,
+        album_id: 1
+      },
+      3: {
+        id: 3,
+        artist_id: 5,
+        album_id: 2
       }
     },
     playlists: {
       11: {
-        playlist_id: 11,
+        id: 11,
+        name: 'playlist name',
+        user_id: 3
       }
     }
   },
