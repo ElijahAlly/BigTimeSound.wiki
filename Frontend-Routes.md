@@ -1,2 +1,2 @@
 - `/`
-&nbsp;- `Splash`
+ - `Splash`
