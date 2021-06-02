@@ -2,9 +2,9 @@
 
 BigTimeSound is a Spotify clone, a popular music streaming service. Spotify has paved the way for streaming in the music industry. It maintains its many users due to its up-to-date UI and interactive features.
 
-### 1. Hosting on Heroku (1 day)
+### 1. Hosting on Heroku (1 day, 6/1/21)
 
-### 2. New account creation, login, and guest/demo log in (1 day)
+### 2. New account creation, login, and guest/demo log in (1 day, 6/2/22)
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating playlists & likes)
