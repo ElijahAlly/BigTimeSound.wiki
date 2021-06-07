@@ -9,12 +9,12 @@ BigTimeSound is a Spotify clone, a popular music streaming service. Spotify has 
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating playlists & likes)
 
-### 3. User Profile Page/Song playback (2 days)
+### 3. User Profile Page/Song playback (3 days)
 - A user's profile page is only visible to the user it belongs to
 - The profile page will show the users most recently played songs and playlists
 - A song will play once clicked on with no further steps
 
-### 4. Playlist CRUD, AWS (3 days)
+### 4. Playlist CRUD, AWS (2 days)
 After logging in, a user can:
 - View, create, edit, and delete songs in their own playlists
 - View recently played songs
